@@ -1,8 +1,8 @@
 {
-  "version": "0.1.3",
-  "versionCode": 1003,
-  "apk": "https://github.com/Darrenliiu/agentpilots-releases/releases/download/android-v0.1.3/AgentPilots-0.1.3-arm64.apk",
-  "sha256": "0159ea901412dc3781d319a35643e5b1d945881a323bb13a09f956d99f6d6202",
-  "size": 15478421,
-  "notes": "AgentPilots 0.1.3"
+  "version": "0.1.4",
+  "versionCode": 1004,
+  "apk": "https://github.com/Darrenliiu/agentpilots-releases/releases/download/android-v0.1.4/AgentPilots-0.1.4-arm64.apk",
+  "sha256": "f95a7349e8fb89898d2d2588fba8280c39f92e7fe34a17f28a436a99e7a31419",
+  "size": 15479461,
+  "notes": "Agent activity now shows code and HTML in compact cards. Tap a card to view the source."
 }
